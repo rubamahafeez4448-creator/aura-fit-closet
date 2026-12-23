@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Aura Fit Closet (Supabase)",
+      "request": "launch",
+      "type": "dart",
+      "program": "${workspaceFolder}/lib/main.dart",
+      "toolArgs": [
+        "--dart-define=SUPABASE_URL=${input:supabaseUrl}",
+        "--dart-define=SUPABASE_PUBLISHABLE_KEY=${input:supabasePublishableKey}"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "supabaseUrl",
+      "type": "promptString",
+      "description": "Supabase project base URL from Project Settings > API",
+      "default": "https://qelzphggyyqeyrimtopr.supabase.co"
+    },
+    {
+      "id": "supabasePublishableKey",
+      "type": "promptString",
+      "description": "Supabase publishable key or legacy anon key; never use a secret/service_role key",
+      "password": true,
+      "default": "sb_publishable_iOK_Yc9jFRv2qOE7xJviAg_TBKogP_7"
+    }
+  ]
+}
